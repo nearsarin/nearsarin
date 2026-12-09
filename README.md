@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **nearsarin/nearsarin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img alt="&quot;Purrogramming is my martial art.&quot;" src="kungfu_cat.gif" width="100%">
